@@ -10,7 +10,7 @@ Undergraduate Psychology student at Universitas Pendidikan Muhammadiyah (UNIMUDA
 An interactive, non-diagnostic self-reflection and psychoeducation web platform for university students managing academic stress and burnout.
 - **Live App:** [platform-psikoedukasi.netlify.app](https://platform-psikoedukasi.netlify.app)
 - **Repository:** [yakobmarindal/platform-psikoedukasi](https://github.com/yakobmarindal/platform-psikoedukasi)
-- **Key Highlights:** Bilingual (ID / EN), 6 canonical APA 7 references (5 live DOIs), 99/99 automated unit tests (`node:test`), 2-page print-optimized A4 PDF export, 100% client-side zero-tracking architecture, and MIT licensed.
+- **Key Highlights:** Bilingual (ID / EN), 6 canonical APA 7 references (5 live DOIs), zero-tracking bilingual share toolkit, 119/119 automated unit tests (`node:test`), 2-page print-optimized A4 PDF export, 100% client-side zero-tracking architecture, and MIT licensed.
 
 #### 2. Toolkit Interaktif Regulasi Diri & Ketenangan Pra-Performa
 A client-side, non-clinical pre-performance self-regulation toolkit integrating Progressive Muscle Relaxation (PMR), slow breathing, action-oriented self-talk reframing, and structured reflection.
