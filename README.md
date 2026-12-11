@@ -16,7 +16,7 @@ An interactive, non-diagnostic self-reflection and psychoeducation web platform 
 A client-side, non-clinical pre-performance self-regulation toolkit integrating Progressive Muscle Relaxation (PMR), slow breathing, action-oriented self-talk reframing, and structured reflection.
 - **Live App:** [toolkit-regulasi-diri.netlify.app](https://toolkit-regulasi-diri.netlify.app)
 - **Repository:** [yakobmarindal/toolkit-regulasi-diri](https://github.com/yakobmarindal/toolkit-regulasi-diri)
-- **Key Highlights:** Bilingual (ID / EN), local Web Audio API cues (off by default), Stop & Swap self-talk card deck across 4 pre-performance contexts, Zimmerman 3-phase self-regulation session sheet with A4 PDF print export, 11 canonical APA 7 references (9 DOIs), 83/83 automated unit tests (`node:test`), 100% client-side zero-tracking architecture, and MIT licensed.
+- **Key Highlights:** Bilingual (ID / EN), local Web Audio API cues (off by default), Stop & Swap self-talk card deck across 4 pre-performance contexts, Zimmerman 3-phase self-regulation session sheet with A4 PDF print export, zero-tracking bilingual share toolkit, 11 canonical APA 7 references (9 DOIs), 97/97 automated unit tests (`node:test`), 100% client-side zero-tracking architecture, and MIT licensed.
 
 ---
 
